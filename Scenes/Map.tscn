@@ -1,7 +1,7 @@
 [gd_scene load_steps=14 format=3 uid="uid://c2cn81exi4yqx"]
 
 [ext_resource type="PackedScene" uid="uid://b35mxcc3d74di" path="res://Scenes/WaterPlane.tscn" id="1_8u2yh"]
-[ext_resource type="Shader" path="res://Shaders/Terrain.gdshader" id="1_italc"]
+[ext_resource type="Shader" uid="uid://nh6034lp86ou" path="res://Shaders/Terrain.gdshader" id="1_italc"]
 [ext_resource type="Texture2D" uid="uid://b67a4e66obqlx" path="res://Shaders/AllSkyFree_Sky_EpicBlueSunset_Equirect.png" id="3_y2d7a"]
 [ext_resource type="Material" uid="uid://cr3d3bff3sxup" path="res://Stylized_Water.material" id="4_3pthh"]
 
@@ -23,9 +23,9 @@ noise = SubResource("FastNoiseLite_aaygo")
 render_priority = 0
 shader = ExtResource("1_italc")
 shader_parameter/albedo = Color(0, 0.584314, 0, 1)
+shader_parameter/noise = SubResource("NoiseTexture2D_ey57i")
 shader_parameter/noise_scale = 50.0
 shader_parameter/height_scale = 2.429
-shader_parameter/noise = SubResource("NoiseTexture2D_ey57i")
 
 [sub_resource type="SphereMesh" id="SphereMesh_cusnu"]
 
@@ -78,3 +78,5 @@ transform = Transform3D(32.0053, -4.84079e-10, 3.72529e-09, -2.19006e-08, 0.9959
 visible = false
 mesh = SubResource("BoxMesh_s4dx4")
 surface_material_override/0 = ExtResource("4_3pthh")
+
+[editable path="Water"]
